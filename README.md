@@ -2,6 +2,8 @@
 
 面向安防监控视频压缩画质评测与客户演示的 **Windows 本地离线桌面端工具**。支持原始监控视频与压缩视频的 **自动起止帧对齐（含中途丢帧容错）**、**CPU / GPU / NPU 异构加速计算官方口径 PSNR / SSIM / VMAF**、**WebGL2 同步画质对比播放**、**批量队列评测** 以及 **品牌化 PDF / HTML 客户交付报告导出**。
 
+> **Windows 离线成品下载**：前往 [Releases 页面](https://github.com/andyalwaysonline/VideoVSPlayer/releases/latest) 直接下载 `VideoVSPlayer-1.0.0-win-x64-setup.exe`（安装包）或 `VideoVSPlayer-1.0.0-win-x64-portable.exe`（绿色免安装单文件版），内置完整 FFmpeg（含 `libvmaf`）、PP-OCRv4 模型与 OpenVINO / DirectML 运行时，客户机双击即用，无需联网或安装 Python。
+
 ---
 
 ## 核心特性

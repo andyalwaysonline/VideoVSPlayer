@@ -36,8 +36,8 @@ win:
     - target: portable
       arch:
         - x64
-  artifactName: '${productName}-${version}-win-${arch}-${target}.${ext}'
 nsis:
+  artifactName: '${productName}-${version}-win-${arch}-setup.${ext}'
   oneClick: false
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
