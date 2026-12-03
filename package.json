@@ -1,0 +1,46 @@
+{
+  "name": "videovsplayer",
+  "version": "1.0.0",
+  "description": "Windows offline surveillance video compression quality comparison & VMAF/PSNR/SSIM evaluation tool with CPU/GPU/NPU acceleration",
+  "main": "./out/main/index.js",
+  "author": "VideoVSPlayer",
+  "license": "MIT",
+  "scripts": {
+    "setup:deps": "node scripts/setup-deps.mjs",
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json",
+    "typecheck:web": "tsc --noEmit -p tsconfig.web.json",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "package:win": "npm run build && electron-builder --win --x64",
+    "package:dir": "npm run build && electron-builder --win --x64 --dir"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "lucide-react": "^1.86.0",
+    "onnxruntime-node": "^1.31.1",
+    "openvino-node": "^2026.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "autoprefixer": "^10.4.20",
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.0",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

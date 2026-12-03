@@ -1,0 +1,48 @@
+appId: com.videovsplayer.app
+productName: VideoVSPlayer
+copyright: Copyright © 2026 VideoVSPlayer
+directories:
+  buildResources: build
+  output: release
+files:
+  - out/**/*
+  - package.json
+  - node_modules/**/*
+  - '!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}'
+  - '!**/node_modules/*/{test,__tests__,tests,powered-test,example,examples}'
+  - '!**/node_modules/*.d.ts'
+  - '!**/node_modules/.bin'
+asar: true
+asarUnpack:
+  - 'node_modules/openvino-node/**/*'
+  - 'node_modules/onnxruntime-node/**/*'
+  - 'node_modules/sharp/**/*'
+  - 'node_modules/@img/**/*'
+extraResources:
+  - from: resources/bin
+    to: bin
+    filter:
+      - '*.exe'
+  - from: resources/models
+    to: models
+    filter:
+      - '*.onnx'
+      - '*.txt'
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: '${productName}-${version}-win-${arch}-${target}.${ext}'
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: VideoVSPlayer
+portable:
+  artifactName: '${productName}-${version}-win-${arch}-portable.${ext}'
+npmRebuild: false

@@ -1,0 +1,16 @@
+node_modules/
+out/
+dist/
+release/
+.vite/
+*.log
+resources/bin/*.exe
+resources/bin/*.zip
+resources/models/*.onnx
+resources/models/*.txt
+tests/fixtures/
+tests/tmp/
+.cache/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
